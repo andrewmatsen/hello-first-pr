@@ -1,6 +1,6 @@
 # hello-first-pr
 
-A tiny demo project used to practice openning a pull request on GitHub.
+A tiny demo project used to practice opening a pull request on GitHub.
 
 ## Usage
 
